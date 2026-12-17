@@ -40,6 +40,31 @@
   padding-block: var(--space-16);
 }
 
+/* 정렬 (모바일) — 좌우 16px, 글자·높이는 모바일 크기로 */
+.exhibition-list-page__sort-mobile {
+  margin-top: calc(var(--space-20) * -1); /* 검색창 아래 여백(16px)과 겹치지 않게 */
+  padding-inline: var(--space-16);
+}
+
+.exhibition-list-page__sort-mobile .sort-button {
+  font-size: var(--mobile-cta-font-size);
+  font-weight: var(--mobile-cta-font-weight);
+  line-height: var(--mobile-cta-line-height);
+}
+
+.exhibition-list-page__sort-mobile .sort-button__toggle {
+  min-height: 3rem; /* 48px */
+}
+
+.exhibition-list-page__sort-mobile .sort-button__toggle img {
+  width: 20px;
+  height: 20px;
+}
+
+.exhibition-list-page__sort-mobile .sort-button__option {
+  padding-block: var(--space-12);
+}
+
 /* 전시 카드 (모바일) — Figma 328px, 좌우 16px / 아래 푸터까지 90px */
 .exhibition-list-page__cards {
   padding-bottom: calc(var(--space-20) * 3 + var(--space-10)); /* 70px (+ 간격 20px) */

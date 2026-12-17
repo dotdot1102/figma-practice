@@ -18,7 +18,7 @@ import './ExhibitionListPage.css'
  * 전시목록 화면 — Figma 3-4. 완성 / mobile2 (292:4467) · desktop2 (375:9048)
  *   - 전시관 탭: 고른 관의 전시만 보여 줌
  *   - 검색: 전시 제목·장소에 검색어가 들어간 전시만 보여 줌
- *   - 정렬(데스크탑): 종료 임박순 = 종료일이 빠른 순 / 전시중 / 종료된 전시
+ *   - 정렬: 종료 임박순 = 종료일이 빠른 순 / 전시중 / 종료된 전시
  */
 function filterExhibitions({ museumIndex, keyword, sort }) {
   const museum = MUSEUM_TABS[museumIndex].museum
@@ -66,6 +66,10 @@ function ExhibitionListPage() {
           <hr className="exhibition-list-page__line exhibition-list-page__mobile" />
           <div className="exhibition-list-page__mobile exhibition-list-page__search-mobile">
             <MSearchBar onSearch={setKeyword} />
+          </div>
+          {/* 정렬(모바일) — Figma 시안에는 없음, 데스크탑 정렬버튼을 모바일 크기로 줄여 사용 */}
+          <div className="exhibition-list-page__mobile exhibition-list-page__sort-mobile">
+            <SortButton value={sort} onChange={setSort} />
           </div>
           <div className="exhibition-list-page__desktop exhibition-list-page__search-desktop">
             <div className="exhibition-list-page__search-field">
