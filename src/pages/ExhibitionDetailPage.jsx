@@ -60,11 +60,12 @@ function ExhibitionDetailPage({ id }) {
     setView({ year: next.getFullYear(), month: next.getMonth() + 1 })
   }
 
-  // 데스크탑 현재전시카드 정보 — 관 안내가 있으면 관람시간·관람료·특이사항까지
+  // 데스크탑 현재전시카드 정보 — 관 안내가 있으면 관람시간·휴관일·관람료·특이사항까지
   const details = exhibition
     ? [
         { label: '전시기간', value: toDashPeriod(exhibition.period) },
         venue && { label: '관람시간', value: venue.hours },
+        venue && { label: '휴관일', value: venue.closedDay },
         { label: '전시장소', value: exhibition.place },
         venue && { label: '관람료', value: venue.fee },
         venue && { label: '특이사항', value: venue.note },
@@ -94,6 +95,7 @@ function ExhibitionDetailPage({ id }) {
                 title={exhibition.title}
                 place={exhibition.place}
                 period={exhibition.period}
+                closedDay={venue?.closedDay}
                 imageSrc={exhibition.imageSrc}
                 imageAlt={exhibition.imageAlt}
               />

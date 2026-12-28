@@ -27,6 +27,7 @@ const COMMON_RESERVATION_NOTICES = [
 export const VENUES = {
   haenggung: {
     hours: '10:00 ~ 19:00 (11월 ~ 2월 10:00 ~ 18:00)',
+    closedDay: '매주 월요일', // 메인 '미술관' 카드와 같은 내용
     fee: '성인 4,000원', // ※ 확인 필요
     note: '입장마감 관람 종료 1시간 전',
     mapName: '수원시립미술관 행궁 본관',
@@ -53,6 +54,7 @@ export const VENUES = {
   manseok: {
     hours: '10:00 ~ 18:00',
     fee: '무료',
+    closedDay: '매주 월요일', // 메인 '미술관' 카드와 같은 내용
     note: '입장마감 17 : 00',
     mapName: '수원시립만석전시관',
     mapUrl: 'https://maps.app.goo.gl/zDntGdcZQJmudZ3W6', // 구글 지도
@@ -72,6 +74,7 @@ export const VENUES = {
     // 데스크탑 현재전시카드(desktop3)에 보이는 관람 정보
     hours: '10:00 ~ 18:00',
     fee: '무료',
+    closedDay: '매주 월요일', // 메인 '미술관' 카드와 같은 내용
     note: '입장마감 시간 17 : 30',
     mapName: '수원시립 아트스페이스 광교',
     mapSrc: mapGwanggyo,
