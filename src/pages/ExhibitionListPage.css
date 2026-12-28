@@ -130,8 +130,9 @@
   .exhibition-list-page__tabs-desktop .m-exhibition-gnb {
     min-height: 3.75rem; /* 60px */
     border-bottom-width: 2px;
-    font-size: var(--text-size-28);
-    white-space: nowrap;
+    font-size: clamp(1.125rem, 1.95vw, var(--text-size-28)); /* 좁은 화면에서는 18px까지 줄임 */
+    white-space: normal; /* 칸이 좁으면 두 줄로 — 옆 탭과 겹치지 않게 */
+    word-break: keep-all;
   }
 
   /* 전시 카드 — 위아래·좌우 60px, 420px 4개 사이 40px */

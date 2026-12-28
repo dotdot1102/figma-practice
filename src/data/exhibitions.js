@@ -57,12 +57,13 @@ export const EXHIBITIONS = [
 ]
 
 // 전시관 탭 — museum 값 순서 = 탭 순서 (null = 전체)
+// desktopLabel의 \u200b: 눈에 보이지 않는 글자. 칸이 좁을 때 이 자리에서 줄이 바뀜
 export const MUSEUM_TABS = [
   { museum: null, mobileLabel: '전체', desktopLabel: '전체' },
-  { museum: 'haenggung', mobileLabel: '수원시립미술관\n행궁 본관', desktopLabel: '수원시립미술관행궁 본관' },
-  { museum: 'manseok', mobileLabel: '수원시립만석\n전시관', desktopLabel: '수원시립만석전시관' },
-  { museum: 'gwanggyo', mobileLabel: '수원시립\n아트스페이스 광교', desktopLabel: '수원시립아트스페이스 광교' },
-  { museum: 'buksuwon', mobileLabel: '수원시립북수원\n전시관', desktopLabel: '수원시립북수원전시관' },
+  { museum: 'haenggung', mobileLabel: '수원시립미술관\n행궁 본관', desktopLabel: '수원시립미술관\u200b행궁 본관' },
+  { museum: 'manseok', mobileLabel: '수원시립만석\n전시관', desktopLabel: '수원시립만석\u200b전시관' },
+  { museum: 'gwanggyo', mobileLabel: '수원시립\n아트스페이스 광교', desktopLabel: '수원시립\u200b아트스페이스 광교' },
+  { museum: 'buksuwon', mobileLabel: '수원시립북수원\n전시관', desktopLabel: '수원시립북수원\u200b전시관' },
 ]
 
 export const findExhibition = (id) => EXHIBITIONS.find((item) => item.id === id)
