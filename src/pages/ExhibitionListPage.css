@@ -65,6 +65,14 @@
   padding-block: var(--space-12);
 }
 
+/* 전시관 탭 (모바일) — 스크롤해도 화면 위에 고정 (FR-07) */
+.exhibition-list-page__tabs {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background-color: var(--white);
+}
+
 /* 전시 카드 (모바일) — Figma 328px, 좌우 16px / 아래 푸터까지 90px */
 .exhibition-list-page__cards {
   padding-bottom: calc(var(--space-20) * 3 + var(--space-10)); /* 70px (+ 간격 20px) */
@@ -118,6 +126,11 @@
   }
 
   /* 전시관 탭 — 좌우 60px · 위아래 12px, 안쪽 13px */
+  /* 데스크탑은 고정하지 않음 */
+  .exhibition-list-page__tabs {
+    position: static;
+  }
+
   .exhibition-list-page__tabs-desktop {
     padding: var(--space-12) calc(var(--space-20) * 3);
   }
